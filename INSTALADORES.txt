@@ -1,0 +1,4 @@
+Instalação MySQL: https://dev.mysql.com/downloads/installer/
+NODE: https://nodejs.org/en/download
+WIN STORE: Python 3.13
+VSCODE: https://code.visualstudio.com/Download
